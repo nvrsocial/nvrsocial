@@ -17,8 +17,9 @@
 ## Projects
 
 ### Active
-- [**Glintwein**](https://github.com/nvrsocial/glintwein)
+- --
 
 ### Completed
+- [**Glintwein**](https://github.com/nvrsocial/glintwein)
 - [**Licensed Key Marketplace**](https://github.com/nvrsocial/license-key-market)
 - [**URL Shortener**](https://github.com/nvrsocial/url-shortener)
